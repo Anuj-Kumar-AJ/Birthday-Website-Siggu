@@ -19,20 +19,20 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
+  name: "Sonam",        // her name, the way you'd write it in a sentence
+  nickname: "Siggu",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
   portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
-  from: "",              // your name. "" = your name is never shown anywhere
+  from: "MAHAN SAMAY",              // your name. "" = your name is never shown anywhere
   replyLink: "",         // optional: a link she can tap at the very end to message you,
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
+  birthdayDate: "2026-12-13",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
                          // Before midnight of that day the page stays locked and shows
                          // a countdown. "" = never locked.
                          // Testing? Open index.html?preview to skip the lock.
@@ -53,6 +53,12 @@ window.BDAY_CONFIG = {
   photos: [
     { src: "assets/images/photo1.jpg", caption: "" },
     { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/photo4.jpg", caption: "" },
+    { src: "assets/images/photo5.jpg", caption: "" },
+    { src: "assets/images/photo6.jpg", caption: "" },
+    { src: "assets/images/photo7.jpg", caption: "" },
+    { src: "assets/images/photo8.jpg", caption: "" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
@@ -66,7 +72,7 @@ window.BDAY_CONFIG = {
     // length, the page notices and restarts your song from the top instead.
     nameAt: 50.36,                 // the second where hbd.mp3 sings the name
     beat: 0.673,                   // seconds per beat (89 beats a minute)
-    songLength: 77.45              // how long hbd.mp3 is, in seconds
+    songLength: 231              // how long hbd.mp3 is, in seconds
   },
 
   /* ---------- 7. Your message ---------------------------------------------- */
@@ -75,8 +81,10 @@ window.BDAY_CONFIG = {
   // No empty lines at all? Then the lines are grouped into cards of about 3.
   // Every word is shown exactly as you type it.
   message: `
+Happy Birthday SIGGUUUUUUUUU
+My cute little sister
 Today is...
-as beautiful as other days
+most beautiful of the YEAR
 
 but you realize
 another year has gone
@@ -84,8 +92,8 @@ in a blink of the eyes
 
 however
 Do you know..?
-today is just special
-so special to you
+I miss you soo much
+I wanted to be with you on this day...
 
 that's why
 Let's make it...
@@ -96,8 +104,11 @@ a piece of happiness to you
 I made all this...
 as a birthday present to you
 
-I'm glad we met on zzz
-thanks for the friendship we made
+I'm glad we met
+
+thanks for the friendship we have
+thanks for being such a troublemaker of my life
+thanks for being my lovely sister
 thanks for everything
 
 I wish you all the best
@@ -118,7 +129,7 @@ but...
 don't worry
 
 because...
-God has your back
+I got your back
 
 and
 this year will be better
@@ -135,7 +146,7 @@ and make it the best memory..
 
 lastly...
 I'd like to wish you one more time
-a very happy birthday babyy ❤️
+a very happy birthday Siguu ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
