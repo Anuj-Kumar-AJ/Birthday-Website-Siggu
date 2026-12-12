@@ -51,14 +51,14 @@ window.BDAY_CONFIG = {
   // example line below, remove the // in front of it and change the file name.
   // To remove a photo, delete its line.
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
-    { src: "assets/images/photo3.jpg", caption: "" },
-    { src: "assets/images/photo4.jpg", caption: "" },
-    { src: "assets/images/photo5.jpg", caption: "" },
-    { src: "assets/images/photo6.jpg", caption: "" },
-    { src: "assets/images/photo7.jpg", caption: "" },
-    { src: "assets/images/photo8.jpg", caption: "" },
+    { src: "assets/images/photo1.jpeg", caption: "" },
+    { src: "assets/images/photo2.jpeg", caption: "" },
+    { src: "assets/images/photo3.jpeg", caption: "" },
+    { src: "assets/images/photo4.jpeg", caption: "" },
+    { src: "assets/images/photo5.jpeg", caption: "" },
+    { src: "assets/images/photo6.jpeg", caption: "" },
+    { src: "assets/images/photo7.jpeg", caption: "" },
+    { src: "assets/images/photo8.jpeg", caption: "" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
